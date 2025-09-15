@@ -1,0 +1,5 @@
+echo "*.class" >> .gitignore
+git add .gitignore
+git commit -m "Add .gitignore"
+git push
+
